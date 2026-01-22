@@ -1,0 +1,5 @@
+package com.example.country.config;
+
+public class CorsConfig {
+
+}
